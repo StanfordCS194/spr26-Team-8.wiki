@@ -27,7 +27,7 @@ Our theme song is "Dracula" by Tame Impala as we are a calm, creative team that 
 ---
 
 ## Team Communication
-* Our team will communicate with our TA using slack, specifically the #team-8 channel.
+* Our team will communicate with our TA using slack, specifically the #team-8-spring26 channel.
 * We have weekly working sessions on Thursday from 9-10:30 pm and Sunday from 8-9:30 pm at Old Union.
 * The teaching team can reach out to us on our @stanford.edu emails: (siyagoel, medhya, jjyim, aaroncl, aclorgen)
 
