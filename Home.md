@@ -1,6 +1,6 @@
 # Team 8
 
-**Team Theme Music:** 
+**Theme Music:** 
 
 ---
 
