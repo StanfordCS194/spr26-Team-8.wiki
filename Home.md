@@ -1,6 +1,6 @@
 # Kay Health
 
-![Wellness Icon](images/wellnessicon.png)
+![Wellness Icon](./images/wellnessicon.png)
 
 ## Project Synopsis
 
