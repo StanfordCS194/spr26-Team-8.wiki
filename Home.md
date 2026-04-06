@@ -1,33 +1,35 @@
-# Team 8
+# Kay Health
 
-**Theme Music:** 
-
----
+![Wellness Icon](images/wellnessicon.png)
 
 ## Project Synopsis
 
-We are building
+We are building Kay Health, a social personal health platform.
+
+Our theme song is "Dracula" by Tame Impala as we are a calm, creative team that moves with intention.
 
 ---
 
 ## Our Team
 
-| Member | Skills | Personal Traits | Desired Growth | Weaknesses |
-|--------|--------|----------------|----------------|------------|
+| Member          | Skills                                                                 | Personal Traits                     | Desired Growth                 | Weaknesses                                                     |
+|-----------------|------------------------------------------------------------------------|------------------------------------|--------------------------------|----------------------------------------------------------------|
+| J Yim           | Product Design, GTM, Full-Stack Web Dev, LLM                          |                                    | Scalable Systems               | Never done mobile app dev, busier quarter                     |
+| Aaron Lee       |                                                                        |                                    |                                |                                                                |
+| Medhya Goel     | Full-stack web dev                                                     |                                    | Mobile apps                    |                                                                |
+| Andreas Lorgen  | Product engineering, interfaces, LLM API calling                      |                                    |                                |                                                                |
+| Siya Goel       | AI, Machine Learning, App/Web Development, User Testing, Project Management | Mediator, Delegator, Organized     | Systems and Scalable Engineering | Does not do well in chaotic environments, avoids conflict, stepping back |
 
 ---
 
 ## Team Communication
-
+* Our team will communicate with our TA using slack, specifically the #team-8 channel.
+* We have weekly working sessions on Thursday from 9-10:30 pm and Sunday from 8-9:30 pm at Old Union.
+* The teaching team can reach out to us on our @stanford.edu emails: (siyagoel, medhya, jjyim, aaroncl, aclorgen)
 
 ---
 
 ## Wiki
 
-[Go to Wiki Home Page](./Home.md)
+https://github.com/StanfordCS194/spr26-Team-8/wiki  
 
----
-
-## Notes
-- Keep this page updated as team roles evolve  
-- Add links to architecture, roadmap, and design docs as the project grows 
