@@ -19,11 +19,6 @@ We are building
 
 ## Team Communication
 
-### Slack
-
-### Working Sessions 
-
-### Contact
 
 ---
 
