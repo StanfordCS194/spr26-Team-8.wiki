@@ -1,6 +1,6 @@
 # Kay Health
 
-<img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-8/main/images/wellnessicon.png" width="100"/>
+<img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-8/main/images/wellnessicon.png" width="200"/>
 
 ## Project Synopsis
 
