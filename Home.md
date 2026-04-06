@@ -10,8 +10,11 @@ We are building Kay Health, a social personal health platform.
 
 ## Our Team
 
-
 Our theme song is "Dracula" by Tame Impala as we are a calm, creative team that moves with intention.
+
+| <img src="images/siya.png" width="150"/> | <img src="images/medhya.png" width="150"/> | <img src="images/j.png" width="150"/> | <img src="images/aaron.png" width="150"/> | <img src="images/andreas.png" width="150"/> |
+|------------------------------------------|---------------------------------------------|--------------------------------------|------------------------------------------|--------------------------------------------|
+| **Siya**                                 | **Medhya**                                  | **J**                                | **Aaron**                                | **Andreas**                                |
 
 | Member          | Skills                                                                 | Personal Traits                     | Desired Growth                 | Weaknesses                                                     |
 |-----------------|------------------------------------------------------------------------|------------------------------------|--------------------------------|----------------------------------------------------------------|
