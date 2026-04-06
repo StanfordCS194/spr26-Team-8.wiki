@@ -6,19 +6,20 @@
 
 We are building Kay Health, a social personal health platform.
 
-Our theme song is "Dracula" by Tame Impala as we are a calm, creative team that moves with intention.
-
 ---
 
 ## Our Team
 
+
+Our theme song is "Dracula" by Tame Impala as we are a calm, creative team that moves with intention.
+
 | Member          | Skills                                                                 | Personal Traits                     | Desired Growth                 | Weaknesses                                                     |
 |-----------------|------------------------------------------------------------------------|------------------------------------|--------------------------------|----------------------------------------------------------------|
+| Siya Goel       | AI, Machine Learning, App/Web Development, User Testing, Project Management | Mediator, Delegator, Organized     | Systems and Scalable Engineering | Does not do well in chaotic environments, avoids conflict, stepping back |
+| Medhya Goel     | Full-stack web dev                                                     |                                    | Mobile apps                    |                                                                |
 | J Yim           | Product Design, GTM, Full-Stack Web Dev, LLM                          |                                    | Scalable Systems               | Never done mobile app dev, busier quarter                     |
 | Aaron Lee       |                                                                        |                                    |                                |                                                                |
-| Medhya Goel     | Full-stack web dev                                                     |                                    | Mobile apps                    |                                                                |
 | Andreas Lorgen  | Product engineering, interfaces, LLM API calling                      |                                    |                                |                                                                |
-| Siya Goel       | AI, Machine Learning, App/Web Development, User Testing, Project Management | Mediator, Delegator, Organized     | Systems and Scalable Engineering | Does not do well in chaotic environments, avoids conflict, stepping back |
 
 ---
 
