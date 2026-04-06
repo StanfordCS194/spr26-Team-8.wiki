@@ -1,6 +1,6 @@
 # Kay Health
 
-![Wellness Icon](./images/wellnessicon.png)
+![Wellness Icon](/spr26-Team-8/images/wellnessicon.png)
 
 ## Project Synopsis
 
