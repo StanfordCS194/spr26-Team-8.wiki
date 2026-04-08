@@ -4,7 +4,9 @@
 
 ## Project Synopsis
 
+<p style="font-weight: normal;">
 We are building Venn, a multimodal life companion that collects your memories, goals, and interests through prompts, photos, notes, and social data, then uses them to help you reflect, discover patterns, and plan meaningful things to do with your friends.
+</p>
 ---
 
 ## Our Team
