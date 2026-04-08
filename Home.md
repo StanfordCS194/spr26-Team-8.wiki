@@ -4,8 +4,7 @@
 
 ## Project Synopsis
 
-We are building Venn, a multimodal social reflection app that helps you capture your life and turn your memories and goals into meaningful plans with friends and visualizations.
-
+We are building Venn, a multimodal life companion that collects your memories, goals, and interests through prompts, photos, notes, and social data, then uses them to help you reflect, discover patterns, and plan meaningful things to do with your friends.
 ---
 
 ## Our Team
