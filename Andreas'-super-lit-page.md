@@ -1,4 +1,4 @@
-Roses are red \n
-Violets are blue \n
-We have things in common \n
+Roses are red
+Violets are blue
+We have things in common
 What should we do?
