@@ -1,10 +1,10 @@
-# Kay Health
+# Venn
 
 <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-8/main/images/wellnessicon.png" width="200"/>
 
 ## Project Synopsis
 
-We are building Kay Health, a social personal health platform.
+We are building Venn, a multimodal social reflection app that helps you capture your life and turn your memories and goals into meaningful plans with friends and visualizations.
 
 ---
 
