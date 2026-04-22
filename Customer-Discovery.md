@@ -14,6 +14,7 @@ We interacted with ~10 interns/students/new grads in real time. We loved hearing
 
 We are showing people the prototypes of our app UI (which currently has authentication, upload, browse, and search functionality) and our chatbot prototype (in a notebook separate from the app). We asked and collected data to answer the questions listed in the table below to understand the response to these prototypes. We specifically focused on understanding whether the users thought the core features of the app were useful, what types of generative outputs they want, and what additional features (if any) would be useful.
 
+## Data Collected
 
 Person | Description | Questions they ask | Apps they save from | How they save | What they want generated | Feature usefulness | Return frequency | Chat usage | Preferred interface | Planning style | Similar products | Time spent
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -21,3 +22,6 @@ Person 1 (Recent Grad) | 22, just graduated, working full-time, trying to build 
 Person 2 (Intern – Social) | 20, summer intern, short time horizon, wants to maximize experience + meet people | “What should I do after work?”“What’s popular here?”“How do I meet people?” | TikTok, Instagram, Google Maps, Snapchat | Heavy TikTok saves + screenshots, Maps lists (forgotten) | Optimized summer plans, group activities, urgency-based recs | Bucket lists (very useful)Itineraries (very useful)Social nudges | High (~2–3x/week) | Active (~10–15 min when planning) | Mobile, chat + visual | Semi-structured, doesn’t want to plan | TikTok, Beli, Google Maps | Planning bursts (~15–20 min) + light browsing
 Person 3 (Intern – Introverted) | 21, quieter intern, wants to explore but struggles with initiative | “What can I do alone?”“What’s low effort but fun?”“How do I not waste my summer?” | Reddit, YouTube, TikTok, Instagram | Messy — screenshots, bookmarks, Notes | Solo plans, gentle nudges, low-pressure suggestions | Bucket lists (somewhat)Flexible itinerariesNudges (very useful) | Very low unless prompted | Occasional (~5–10 min, journaling style) | Mobile, chat | Minimal, avoids planning | None consistently | Low (~5 min unless triggered)
 Person 4 (Recent Grad – Structured) | 23, working full-time, more organized but struggles with execution | “How do I structure my week?”“What should I prioritize?”“How do I actually do saved things?” | Instagram, LinkedIn, Substack, Google Maps | Notion + screenshots + bookmarks (fragmented) | Actionable plans, prioritized lists, short-term execution | Bucket lists (less useful)Itineraries (useful)Action plans (most useful) | Moderate (~1–2x/week) | Purposeful (~10 min sessions) | Mobile (+ desktop optional) | Structured but inconsistent | Notion, Google Calendar, Apple Reminders | Weekly planning (~15–20 min) + daily quick checks
+
+## PRD
+PRD (changes are in blue)
