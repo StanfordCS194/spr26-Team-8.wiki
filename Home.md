@@ -2,7 +2,7 @@
 
 <img src="https://github.com/StanfordCS194/spr26-Team-8/blob/main/images/Venn_TP.png" width="300"/>
 
-Do the things you want to do
+Do things.
 
 ## Project Synopsis
 
