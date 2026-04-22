@@ -24,4 +24,4 @@ Person 3 (Intern – Introverted) | 21, quieter intern, wants to explore but str
 Person 4 (Recent Grad – Structured) | 23, working full-time, more organized but struggles with execution | “How do I structure my week?”“What should I prioritize?”“How do I actually do saved things?” | Instagram, LinkedIn, Substack, Google Maps | Notion + screenshots + bookmarks (fragmented) | Actionable plans, prioritized lists, short-term execution | Bucket lists (less useful)Itineraries (useful)Action plans (most useful) | Moderate (~1–2x/week) | Purposeful (~10 min sessions) | Mobile (+ desktop optional) | Structured but inconsistent | Notion, Google Calendar, Apple Reminders | Weekly planning (~15–20 min) + daily quick checks
 
 ## PRD
-PRD (changes are in blue)
+[PRD](https://docs.google.com/document/d/1PAnGQhO2HX5NMADdc8TvOuVOxrEqsfWFB-OBUWAmVVA/edit?usp=sharing)(changes are in blue)
