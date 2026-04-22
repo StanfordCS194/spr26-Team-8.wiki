@@ -1,3 +1,20 @@
+## The rationale for determining your target audience (who is the desperate user?)
+
+We focused on studying young adults who are transitioning (college students, interns, and recent grads) because they often experience the problem Venn is trying to solve. This group saves a high volume of content across platforms (TikTok, Instagram, screenshots, Notes), but rarely revisits or acts on it. At the same time, they are trying to be more intentional about their lives and build routines and explore cities. The desperate user is someone who feels overwhelmed by the information they save and don’t know how to organize/explore it. They regularly say things like “we should do this” but never follow up on it. They also want to feel more intentional about their identity, time, and relationships but don’t have enough time to do this.
+
+## How did you become more of an expert on this target audience?
+
+We became more of an expert by moving beyond assumptions and observing actual behaviors and gaps. We noticed that a lot of people like to save things but don’t know how to organize the information effectively. Users also rarely revisit content unless something triggers them to do so. Overall, there is a consistent gap between what people say they want to do and what they actually do. We also saw differences in what people wanted. Some people cared about maximizing their time whereas others wanted prioritized, actionable plans. Some wanted low-pressure, solo suggestions. The differences in these users is important as we look at converting intent into action.
+
+## How many members of the target audience did you interact with in real time?
+
+We interacted with ~10 interns/students/new grads in real time. We loved hearing their responses on what would make our app unique.
+
+## What prototypes were you able to get in front of the target audience and how did you measure the response to these prototypes? What type of data were you able to collect in addition to subjective observations?
+
+We are showing people the prototypes of our app UI (which currently has authentication, upload, browse, and search functionality) and our chatbot prototype (in a notebook separate from the app). We asked and collected data to answer the questions listed in the table below to understand the response to these prototypes. We specifically focused on understanding whether the users thought the core features of the app were useful, what types of generative outputs they want, and what additional features (if any) would be useful.
+
+
 Person | Description | Questions they ask | Apps they save from | How they save | What they want generated | Feature usefulness | Return frequency | Chat usage | Preferred interface | Planning style | Similar products | Time spent
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Person 1 (Recent Grad) | 22, just graduated, working full-time, trying to build life in new city, feels overwhelmed but wants to be intentional | “What should I do this weekend?”“What have I been interested in lately?”“What are good solo activities near me?” | Instagram, TikTok, Google Maps, Spotify, Notes | Screenshots + IG saves, sends links to friends/self, Maps for restaurants | Weekend plans, social reminders, identity insights | Bucket lists (if personalized)Itineraries (low-effort)Friend suggestions | Rarely (every 2–3 weeks) | Casual (~5–10 min, few times/week) | Mobile, chat | Loose, group chats, low follow-through | Pinterest, Notion, Apple Notes | Passive browsing + short planning sessions
