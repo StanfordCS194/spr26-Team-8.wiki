@@ -8,7 +8,7 @@ We became more of an expert by moving beyond assumptions and observing actual be
 
 ## How many members of the target audience did you interact with in real time?
 
-We interacted with 8 interns/students/new grads in real time. We loved hearing their responses on what would make our app unique.
+We interacted with 9 interns/students/new grads in real time. We loved hearing their responses on what would make our app unique.
 
 ## What prototypes were you able to get in front of the target audience and how did you measure the response to these prototypes? What type of data were you able to collect in addition to subjective observations?
 
