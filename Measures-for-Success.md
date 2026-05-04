@@ -1,3 +1,22 @@
+<h2>Score Key</h2>
+
+<table>
+  <tr>
+    <th>0</th>
+    <th>0.3</th>
+    <th>0.5</th>
+    <th>0.7</th>
+    <th>1.0</th>
+  </tr>
+  <tr>
+    <td>Not Started</td>
+    <td>To Be Determined</td>
+    <td>On Track</td>
+    <td>Delivered</td>
+    <td>Beyond Expectations</td>
+  </tr>
+</table>
+
 <h2>Objective 1</h2>
 
 <table>
