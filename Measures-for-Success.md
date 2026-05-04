@@ -2,23 +2,27 @@
 
 <table>
   <tr>
-    <th>O</th>
-    <th>Venn drives real-world action and does not just save content</th>
+    <th>Objective and Key Results (OKRs)</th>
+    <th>Scores and Notes</th>
   </tr>
   <tr>
-    <td>KR 1</td>
+    <td><strong>O</strong></td>
+    <td>Venn drives real-world action and does not just save content</td>
+  </tr>
+  <tr>
+    <td><strong>KR 1</strong></td>
     <td>Users are completing at least 1 suggested action (e.g., a nudge, completing an item on the itinerary/bucket lists generated) weekly/biweekly</td>
   </tr>
   <tr>
-    <td>KR 2</td>
+    <td><strong>KR 2</strong></td>
     <td>Users construct at least 1 personalized list (bucket list/itinerary) per week</td>
   </tr>
   <tr>
-    <td>KR 3</td>
+    <td><strong>KR 3</strong></td>
     <td>Users revisit saved items within 7 days</td>
   </tr>
   <tr>
-    <td>KR 4</td>
+    <td><strong>KR 4</strong></td>
     <td>Users report “Venn helped me follow through on something I cared about”</td>
   </tr>
 </table>
@@ -27,23 +31,27 @@
 
 <table>
   <tr>
-    <th>O</th>
-    <th>Venn does contain emotional and social value</th>
+    <th>Objective and Key Results (OKRs)</th>
+    <th>Scores and Notes</th>
   </tr>
   <tr>
-    <td>KR 1</td>
+    <td><strong>O</strong></td>
+    <td>Venn does contain emotional and social value</td>
+  </tr>
+  <tr>
+    <td><strong>KR 1</strong></td>
     <td>Users engage with reflection features (memory retrieval, patterns, recap) weekly/biweekly</td>
   </tr>
   <tr>
-    <td>KR 2</td>
+    <td><strong>KR 2</strong></td>
     <td>Users share content or interact with a friend inside/outside Venn</td>
   </tr>
   <tr>
-    <td>KR 3</td>
+    <td><strong>KR 3</strong></td>
     <td>Users generate suggestions from the chatbot that involve social actions (plans with friends)</td>
   </tr>
   <tr>
-    <td>KR 4</td>
+    <td><strong>KR 4</strong></td>
     <td>Users say Venn feels “supportive, not judgmental”</td>
   </tr>
 </table>
