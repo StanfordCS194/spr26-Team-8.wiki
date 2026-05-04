@@ -86,7 +86,7 @@
   <tr>
     <td>Average Session Duration</td>
     <td>Time tracked from application launch to the last interaction</td>
-    <td>In early testing, users should spend enough time exploring saved content and prompts. This shows features are useful and engaging. Score: 0.5. </td>
+    <td>In early testing, users should spend enough time exploring saved content and prompts. This shows features are useful and engaging. Score: 0.5 </td>
   </tr>
   <tr>
     <td>% of users who return within 1st week of use</td>
