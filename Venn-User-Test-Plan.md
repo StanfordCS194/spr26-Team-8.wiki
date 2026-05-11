@@ -35,7 +35,9 @@ If this does not work:
 ---
 # User Flow
 
-Once logged in, users will be encouraged to freely explore the app with only minimal direction. We intentionally want to avoid over-explaining functionality because part of the goal is understanding what feels discoverable versus confusing. However, we will provide enough structure to ensure testers interact with the main product flows we are evaluating. 
+Once logged in, users will be encouraged to freely explore the app with only minimal direction: "Welcome to Venn. The idea of the app is to function as an AI-powered universal favorites folder. Please take a minute to go through our onboarding flow and poke around into whatever seems interesting to you." 
+
+Afterwards, we will start walking through the identified main product flows identified below. 
 
 ## Phase 1 — Upload & Capture
 
