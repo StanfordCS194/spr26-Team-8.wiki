@@ -2,7 +2,7 @@
 
 Thank you for helping test **Venn**!
 
-Venn is a multimodal life companion designed to help people remember what matters, reflect on their lives, and turn saved content into meaningful action. Instead of letting screenshots, posts, notes, and memories disappear across apps, Venn helps users rediscover them through AI-powered retrieval, planning, and reflection.
+Venn is a multimodal life companion designed to help young adults like you reflect on their lives, identify their passions and interests, and turn saved content into meaningful, real-world experiences. Instead of letting screenshots, ideas, notes, and memories disappear across apps, Venn helps users rediscover and synthesize them through AI-powered retrieval and planning.
 
 Today, we want to learn:
 
@@ -10,33 +10,28 @@ Today, we want to learn:
 * Whether users understand the core value proposition
 * Which features feel most useful or emotionally meaningful
 * How people naturally interact with the chatbot and memory retrieval
-* What users would realistically revisit over time
+* What features users would realistically revisit over time
 
-There are no right or wrong answers. We are testing the product, not you. Please think aloud whenever possible and share reactions, confusion, frustrations, or ideas as they happen.
+There are no right or wrong answers. We are testing the product, not you. Please think aloud whenever possible and share reactions, confusion, frustrations, or ideas as they happen. 
 
 ---
 
 # Setup
 
-## Login Information
-
-Please use the admin test account:
-
-* **Email:** `admin@testing.com`
-* **Password:** `password`
-
-> Note: The admin account is already prepopulated with images that users can start asking questions about.
-
-## Initial Instructions
-
-Please use our TestFlight link `()` to access the app.
+Click on our TestFlight link `()` to access the app.
 
 If this does not work:
 
 1. Download **Expo**
 2. Scan the QR code to launch the app
+3. Login using the admin test account:
 
-   * The QR code will be open on someone’s terminal during testing.
+* **Email:** `admin@testing.com`
+* **Password:** `password`
+
+> Note: The QR code will be open on someone’s terminal during testing.
+
+> Note: The admin account is already prepopulated with images that users can start asking questions about.
 ---
 # User Flow
 
