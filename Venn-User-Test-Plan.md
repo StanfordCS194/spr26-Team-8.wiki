@@ -178,6 +178,6 @@ After testing sessions conclude, the team will discuss observations together dur
 
 During testing, we generally want users to explore independently because observing natural behavior provides the most valuable insights into discoverability, usability, and user mental models. We want to see where users become confused, what assumptions they make, and which flows feel intuitive without guidance. Because of this, we will initially encourage users to attempt tasks on their own before asking questions.
 
-However, we also recognize that there is a point where frustration stops being productive. If users become repeatedly stuck, blocked by technical issues, or unable to continue meaningful exploration, we will intervene lightly to help them move forward. When intervening, we will try to avoid leading users toward “correct” behaviors or overly explaining intended workflows. Instead, we will provide minimal nudges that allow the user to continue naturally exploring the product.
+However, if users have spent 2 minutes trying to delete an image, the issue of unintuitive functionality is already clear to us, so we should intervene and point out the intended flow for deleting images. We will provide minimal nudges that allow the user to continue naturally exploring the product within the alloted time frame.
 
 
