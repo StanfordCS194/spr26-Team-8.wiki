@@ -18,7 +18,7 @@ There are no right or wrong answers. We are testing the product, not you. Please
 
 # Setup
 
-Click on our TestFlight link `()` to access the app.
+Click on our TestFlight link https://testflight.apple.com/join/6bBhMCn5 to access the app.
 
 If this does not work:
 
