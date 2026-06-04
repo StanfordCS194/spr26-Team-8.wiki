@@ -1,6 +1,6 @@
 # Venn
 
-<img src="https://github.com/StanfordCS194/spr26-Team-8/blob/main/images/Venn_TP.png" width="300"/>
+<img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-8/main/assets/images/icon.png" width="300"/>
 
 Do things.
 
