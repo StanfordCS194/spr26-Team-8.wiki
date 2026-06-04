@@ -1,6 +1,6 @@
 # Promo Video
 
-GitHub wikis **do not allow inline `<video>` players** (the tag gets stripped for security), so use the thumbnail or link below to watch.
+GitHub wikis **do not allow inline `<video>` players** (the tag gets stripped for security), so click the thumbnail or link below to download and watch.
 
 [![Watch Venn promo video — click to play](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-8/VENN-promo-poster.jpg)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-8/VENN-promo.mp4)
 
