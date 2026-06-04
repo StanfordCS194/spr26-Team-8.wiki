@@ -6,7 +6,7 @@ Do things.
 
 ## Promo Video
 
-Watch our product demo: **[Promo Video](Promo-Video)**
+Watch our video: **[Promo Video](Promo-Video)**
 
 ## Project Synopsis
 
