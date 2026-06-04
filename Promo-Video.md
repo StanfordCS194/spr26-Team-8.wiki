@@ -1,8 +1,7 @@
 # Promo Video
 
-<video width="100%" controls playsinline>
-  <source src="https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-8/VENN-promo.mp4" type="video/mp4">
-  Your browser does not support embedded video.
-</video>
+GitHub wikis **do not allow inline `<video>` players** (the tag gets stripped for security), so use the thumbnail or link below to watch.
 
-**[Download VENN promo video (MP4)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-8/VENN-promo.mp4)**
+[![Watch Venn promo video — click to play](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-8/VENN-promo-poster.jpg)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-8/VENN-promo.mp4)
+
+**▶ [Watch / download VENN promo (MP4)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-8/VENN-promo.mp4)**
