@@ -6,7 +6,7 @@ Do things.
 
 ## Promo Video
 
-Watch our video: **[Promo Video](Promo-Video)**
+[Watch the YouTube Video](https://youtu.be/vy_tlWe2b98)
 
 ## Project Synopsis
 
