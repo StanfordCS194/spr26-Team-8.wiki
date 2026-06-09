@@ -12,9 +12,9 @@ https://docs.google.com/document/d/1PAnGQhO2HX5NMADdc8TvOuVOxrEqsfWFB-OBUWAmVVA/
 
 ## Related Documents/Links
 
-- Audio Notes
-- Rodeo
-- Tech Crunch Article
+- https://www.audionotes.app/blog/best-personal-knowledge-management-tools 
+- https://rodeorodeorodeo.com/
+- https://techcrunch.com/2023/09/07/new-app-moments-helps-you-maintain-your-personal-and-professional-relationships/
 
 ## Overview
 
