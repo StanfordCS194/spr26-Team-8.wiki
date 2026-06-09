@@ -99,7 +99,7 @@
     <td>Measures whether users find value in uploading/adding content. Low values suggest onboarding friction Score: 0.7 </td>
   </tr>
   <tr>
-    <td>% of uploaded items revisited within 7 days</td>
+    <td>7 day retention</td>
     <td>Percentage of uploaded content that users return to within a week</td>
     <td>Core to Venn’s value. If low, retrieval and resurfacing features are not effective. Score: 0.5 </td>
   </tr>
