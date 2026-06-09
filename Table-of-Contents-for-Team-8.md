@@ -11,4 +11,4 @@
 * Measures for Success: https://github.com/StanfordCS194/spr26-Team-8/wiki/Measures-for-Success
 * User Test Plan: https://github.com/StanfordCS194/spr26-Team-8/wiki/Venn-User-Test-Plan
 * Promo Video: https://github.com/StanfordCS194/spr26-Team-8/wiki/Promo-Video
-* Demo Day:
+* Demo Day: https://github.com/StanfordCS194/spr26-Team-8/wiki/Demo-Day
