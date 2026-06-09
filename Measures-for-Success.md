@@ -89,7 +89,7 @@
     <td>In early testing, users should spend enough time exploring saved content and prompts. This shows features are useful and engaging. Score: 0.5 </td>
   </tr>
   <tr>
-    <td>% of users who return within 1st week of use</td>
+    <td>7 Day Retention</td>
     <td>Percentage of users who open the app at least once within 7 days after first use</td>
     <td>Strong signal of early retention and product value. Score: 0.3 </td>
   </tr>
@@ -99,7 +99,7 @@
     <td>Measures whether users find value in uploading/adding content. Low values suggest onboarding friction Score: 0.7 </td>
   </tr>
   <tr>
-    <td>7 Day Retention</td>
+    <td>% of uploaded items revisited within 7 days</td>
     <td>Percentage of uploaded content that users return to within a week</td>
     <td>Core to Venn’s value. If low, retrieval and resurfacing features are not effective. Score: 0.5 </td>
   </tr>
