@@ -1,4 +1,5 @@
 ### Demo Video
+![Demo Video](https://github.com/StanfordCS194/spr26-Team-8/blob/main/images/UploadsPerSession.png)
 
 
 ### KPI Measurements
