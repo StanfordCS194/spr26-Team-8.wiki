@@ -195,3 +195,19 @@ P0 = Top priority (Must be included in the MVP / first release)
 P1 = Lower priority (Can come after the MVP once the core experience is working)
 
 P2 = Stretch Goal (Future feature that would be nice to have if there is extra time or resources)
+
+| Feature | Specific Feature | Students | Recent Movers | User Story | Priority |
+|----------|----------|----------|----------|----------|----------|
+| Capture & Save | 1.1 Upload from Photo Library | High | High | As a user, I want to upload photos and videos from my library so I can preserve moments and ideas easily. | P0 |
+| Capture & Save | 1.2 Upload from Files | Medium | Medium | As a user, I want to save screenshots, documents, and notes from files. | P0 |
+| Capture & Save | 1.3 Share to App from Other Apps | High | High | As a user, I want to share content directly from other apps into Venn. | P0 |
+| Organize & Retrieve | 2.1 Search & Retrieval | High | High | As a user, I want to browse everything I've saved in one place and search for key content. | P0 |
+| Organize & Retrieve | 2.2 Share Content with Friends | High | Medium | As a user, I want to share content I find interesting with friends so we can do it together. | P1 |
+| AI Chat & Memory | 3.1 Chatbot for Generative Ideas & Lists | High | High | As a user, I want to ask questions like "What white dresses did I save?" and receive personalized answers. | P0 |
+| AI Chat & Memory | 3.2 Social Challenges & Shared Goals | High | High | As a user, I want to create shared goals and challenges with friends so it is easier and more fun to spend time together. | P2 |
+| Proactive Engagement | 4.1 In-App Nudges | High | High | As a user, I want reminders to revisit saved goals and bucket-list ideas. | P0 |
+| Proactive Engagement | 4.2 Conversational Suggestions | Medium | High | As a user, I want the app to proactively suggest activities and create plans based on what I've saved. | P2 |
+| Future Self & Discovery | 5.1 Story Mode / Monthly Recap | Medium | Medium | As a user, I want a monthly recap of my life so I can reflect on what mattered and see how I am changing over time. | P2 |
+| Future Self & Discovery | 5.2 Memory Capsules & Time Travel Reflection | Medium | Medium | As a user, I want to save messages for my future self and reflect on how I have changed so I can better understand my growth. | P2 |
+| Future Self & Discovery | 5.3 Personalized Discovery Feed | High | High | As a user, I want personalized recommendations for places, events, and activities so I can turn my interests into real experiences. | P1 |
+| Future Self & Discovery | 5.4 Time-Aware Recommendations | High | High | As a user, I want recommendations tailored to specific times and contexts so they are relevant when I need them. | P1 |
