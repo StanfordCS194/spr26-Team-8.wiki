@@ -63,7 +63,7 @@ Three major trends create an opportunity for Venn:
 
 The opportunity we are most excited about is helping people bridge the gap between knowing what matters to them and actually acting on it. Most people already know they want to text a friend, try a new place, or spend more time doing things they care about. The hard part is creating a system that makes those actions feel timely, low-friction, and motivating.
 
-## Realistic Targets by June
+### Realistic Targets by June
 
 By June, a fulfilling goal would be to:
 
@@ -71,7 +71,7 @@ By June, a fulfilling goal would be to:
 - Show that users feel more reflective or more likely to follow through on goals
 - Validate that at least one core feature (dynamic prompts, memory retrieval, inbox with saved chats) provides clear value
 
-## TAM
+### TAM
 
 The initial target market is college students and young adults who already use multiple apps to save memories, goals, and plans.
 
