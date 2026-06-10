@@ -701,11 +701,16 @@ As Venn evolved, we continuously refined the user experience through user interv
 ## Technical Considerations
 
 Venn is being built as a mobile-first React Native application using Expo, with iOS as the primary platform and Android support planned. The product relies on Supabase for authentication, storage, and user data management, while OpenAI and Anthropic APIs power chat, memory retrieval, image understanding, and personalized recommendations.
+
 Several engineering constraints impact product design. First, AI-powered features such as chat, image understanding, weekly recaps, and personalized nudges incur usage-based API costs that scale with user activity. Second, image understanding occurs asynchronously after upload, meaning newly uploaded content may not be immediately available for retrieval or recommendations. Third, current search functionality relies primarily on extracted text and metadata rather than fully semantic multimodal search, which may limit recall quality for some queries.
+
 The product also depends on integrations such as photo library uploads and sharing content directly into Venn from other applications. Features like Instagram imports and native sharing require platform-specific implementations and additional testing across devices. As a result, maintaining feature parity between iOS and Android may increase development and QA effort.
+
 For the MVP, Venn is optimized for commodity smartphones and does not require custom hardware. Future features such as calendar integrations, advanced semantic search, and richer social experiences may require additional backend infrastructure, native development work, and increased operational costs.
+
 Key technical risks include scaling AI costs, maintaining reliable third-party API integrations, ensuring fast retrieval across growing memory collections, and providing a seamless user experience while AI processing occurs in the background. These constraints should be considered when defining launch scope and future feature priorities.
 
 To ensure the final version of Venn was tested in a realistic environment, we distributed the application through Apple TestFlight rather than relying solely on local development builds. TestFlight allowed us to validate the full user experience on physical devices, including onboarding, photo uploads, sharing content into Venn, notifications, and overall performance. This was particularly important because several core features, such as the iOS share extension and native integrations, behave differently in development environments than they do in production. By deploying through TestFlight, we were able to identify platform-specific bugs, test installation and update flows, gather feedback from external testers, and gain confidence that the product would function reliably for real users. This process also helped us evaluate performance, stability, and usability under conditions that more closely resemble a public launch.
+
 
 
