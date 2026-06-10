@@ -671,6 +671,32 @@ Late May | TestFlight Release | Deployed the near-final version to TestFlight, e
 Early June | Final User Testing & KPI Evaluation | Analyzed user engagement data and validated Venn's ability to transform saved content into personalized recommendations and actions.
 June 10 | Software Fair & Final Release | Demonstrated Venn at the CS194 Software Fair and submitted final code, documentation, demo video, and evaluation materials.
 
-## Hello
+## Design Considerations 
+
+### Key Links
+
+* https://developer.apple.com/design/human-interface-guidelines/
+* https://m3.material.io/
+* https://www.w3.org/WAI/standards-guidelines/wcag/
+* https://mobbin.com/
+
+As Venn evolved, we continuously refined the user experience through user interviews, prototype testing, and iterative feedback. Our design philosophy focused on reducing friction when capturing content, helping users rediscover previously saved information, and transforming passive collections of memories into actionable recommendations.
+
+### Key Design Considerations
+
+* **Low-friction content capture** – Users should be able to quickly import screenshots, photos, notes, social media content, and other memories with minimal effort.
+
+* **Memory retrieval over storage** – Rather than acting as another repository, Venn prioritizes resurfacing relevant content and generating meaningful recommendations.
+
+* **Explainable recommendations** – Users should understand why specific recommendations, itineraries, or bucket list items were generated from their saved content.
+
+* **Reflection and action** – Interfaces should encourage users not only to save memories but also to revisit them and take meaningful action.
+
+* **Mobile-first design** – Since most content capture occurs on mobile devices, interactions were designed primarily for mobile workflows.
+
+* **Trust and privacy** – Because users upload personal memories and interests, clear permissions and transparency were prioritized throughout the experience.
+
+* **Accessibility and readability** – Visual hierarchy, typography, spacing, and contrast were designed to support usability across a wide range of users.
+
 
 
