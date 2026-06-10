@@ -1,7 +1,5 @@
 https://docs.google.com/document/d/1PAnGQhO2HX5NMADdc8TvOuVOxrEqsfWFB-OBUWAmVVA/edit?usp=sharing
 
-# PRD for Venn
-
 ## Version History
 
 - 4/05/2026 Version 0.1 - Template created
