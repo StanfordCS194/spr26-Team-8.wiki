@@ -7,13 +7,19 @@ To evaluate whether Venn successfully delivers on its mission of helping users m
 
 #### Uploads per Session
 
+![Uploads per Session](https://github.com/StanfordCS194/spr26-Team-8/blob/main/images/UploadsPerSession.png)
+
 The **Uploads per Session** metric measures how much content users added during each visit. Consistent upload activity throughout testing demonstrates that users were willing to trust Venn as a repository for their memories, goals, screenshots, and ideas. Since Venn's experience relies on understanding user-generated content, successful uploads represent the first step toward personalization. Periodic spikes in uploads suggest that users saw enough value in the platform to continuously contribute new content, which is essential for generating meaningful recommendations, reflections, and future experiences.
 
 #### Prompt Generation
 
+![Number Prompts](https://github.com/StanfordCS194/spr26-Team-8/blob/main/images/NumberPrompts.png)
+
 The **Prompt Generation** metric measures how frequently users interacted with Venn's chatbot to generate recommendations, bucket lists, itineraries, and other personalized outputs. This was one of the strongest engagement metrics observed during testing, with multiple days exceeding 15 prompts and a peak approaching 25 prompts. These results directly validate Venn's core value proposition. Rather than treating the app as passive storage, users actively engaged with the system to make decisions, discover activities, and create plans. The high volume of prompts demonstrates that users found value in Venn's ability to transform saved memories and interests into actionable suggestions.
 
 #### Average Session Duration
+
+![Avg Session Duration](https://github.com/StanfordCS194/spr26-Team-8/blob/main/images/SessionDuration.png)
 
 The **Average Session Duration** metric measures how long users spent interacting with Venn after opening the app. Most sessions lasted several minutes, with several particularly long sessions where users spent significant time exploring memories, uploading content, and interacting with the chatbot. This supports Venn's core mission because users were not simply opening the application and immediately leaving. Instead, they actively engaged with their saved content, reflected on past experiences, and generated personalized recommendations. Longer sessions suggest that users found value in both reflection and discovery, aligning closely with Venn's goal of helping people better understand themselves and act on what matters most.
 
