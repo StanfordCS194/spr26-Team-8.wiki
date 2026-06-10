@@ -451,13 +451,10 @@ We will focus our messaging on Venn's core value proposition: helping users turn
 
 Key messages include:
 
-"Turn saved content into real experiences."
-
-"Remember what matters."
-
-"Stop saving. Start doing."
-
-"Your life, connected in one place."
+* "Turn saved content into real experiences."
+* "Remember what matters."
+* "Stop saving. Start doing."
+* "Your life, connected in one place."
 
 Users will be educated through a guided onboarding experience that imports their photos, screenshots, and saved content and immediately demonstrates value through personalized insights and suggested prompts. Interactive tutorials and example questions (e.g., "What have I been interested in lately?") will help users understand the product's capabilities.
 
@@ -467,19 +464,19 @@ To learn from users, we will conduct interviews with beta testers, collect in-ap
 
 ### Positioning
 
-Venn helps you turn saved content into real-life action.
+**Venn helps you turn saved content into real-life action.**
 
 Unlike productivity apps that focus on tasks or social apps that focus on content consumption, Venn helps users remember what matters and follow through.
 
 ### Launch Strategy
 
-#### Phase 1: Closed Beta (100–200 users)
+**Phase 1: Closed Beta (100–200 users)**
 
 Recruit Stanford students through WiCS, BASES, dorms, and friend networks.
 
 Focus on validating retention and identifying the core “aha moment.”
 
-#### Phase 2: Campus Launch
+**Phase 2: Campus Launch**
 
 Host “Digital Declutter Challenge” events.
 
@@ -487,26 +484,21 @@ Partner with student organizations and campus newsletters.
 
 Offer referral rewards for inviting friends.
 
-#### Phase 3: Multi-Campus Expansion
+**Phase 3: Multi-Campus Expansion**
 
 Launch ambassador programs at Stanford, Berkeley, UCLA, Michigan, and other universities.
 
 ### Marketing Channels
 
-**TikTok/Reels:** “I found 200 restaurants I forgot I saved.”
-
-**Instagram:** Reflection, memories, and life recaps.
-
-**LinkedIn:** Intentional living and AI for self-understanding.
-
-**Campus ambassadors:** Peer-to-peer adoption.
+* **TikTok/Reels:** “I found 200 restaurants I forgot I saved.”
+* **Instagram:** Reflection, memories, and life recaps.
+* **LinkedIn:** Intentional living and AI for self-understanding.
+* **Campus ambassadors:** Peer-to-peer adoption.
 
 ### Growth Loops
 
-**Friend recommendations:** Shared interests and activity suggestions encourage invites.
-
-**Monthly recaps:** Users share personalized life summaries.
-
-**Collaborative planning:** Friends use Venn together for bucket lists and activities.
+* **Friend recommendations:** Shared interests and activity suggestions encourage invites.
+* **Monthly recaps:** Users share personalized life summaries.
+* **Collaborative planning:** Friends use Venn together for bucket lists and activities.
 
 ## Metrics for Success
