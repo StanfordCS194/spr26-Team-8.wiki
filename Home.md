@@ -2,6 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-8/main/assets/images/icon.png" width="300"/>
 
+<img width="444" height="444" alt="testflight-qr" src="https://github.com/user-attachments/assets/26222467-ea76-4133-b9ff-e27a94d59c82" />
+
+
 Do things.
 
 ## Promo Video
