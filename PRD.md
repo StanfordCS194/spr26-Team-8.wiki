@@ -671,8 +671,6 @@ Late May | TestFlight Release | Deployed the near-final version to TestFlight, e
 Early June | Final User Testing & KPI Evaluation | Analyzed user engagement data and validated Venn's ability to transform saved content into personalized recommendations and actions.
 June 10 | Software Fair & Final Release | Demonstrated Venn at the CS194 Software Fair and submitted final code, documentation, demo video, and evaluation materials.
 
-</body></html>
-
 ## Hello
 
 
