@@ -656,3 +656,48 @@ Together, these metrics provide evidence that Venn is achieving its core mission
 
 While long-term retention remains the largest opportunity for improvement, the overall data suggests that users understand and engage with Venn's central experience of transforming fragmented digital content into personalized insights, recommendations, and real-world actions.
 
+## Timeline
+Date | Milestone | Outcome
+-- | -- | --
+Early April | Team Formation & Problem Discovery | Established team, identified the problem of fragmented digital memories and intentions, and began customer discovery interviews.
+April 3–13 | Product Requirements Document (PRD) | Defined Venn's vision, target users, core features, success metrics, and technical requirements.
+April 6–24 | Customer Discovery & Market Research | Conducted user interviews and validated that users save content across many platforms but rarely revisit it.
+Mid–Late April | Early Prototyping | Created initial designs and workflows for content ingestion, memory retrieval, and chatbot interactions.
+April 29 | Demo Day 1 – Functional Prototype | Presented the first working prototype and collected user feedback on uploads, retrieval, and recommendation generation.
+Early May | User Flow & Test Plan Development | Designed evaluation metrics, KPIs, testing procedures, and success criteria.
+May 13 | Demo Day 2 – Midpoint Review | Tested a more complete version of Venn with users following structured test plans and gathered quantitative feedback.
+Mid–Late May | Feature Iteration & Analytics Integration | Improved onboarding, uploads, recommendation generation, and implemented KPI tracking dashboards.
+Late May | TestFlight Release | Deployed the near-final version to TestFlight, enabling real-world testing and collection of engagement metrics such as uploads, prompts, retention, and session duration.
+Early June | Final User Testing & KPI Evaluation | Analyzed user engagement data and validated Venn's ability to transform saved content into personalized recommendations and actions.
+June 10 | Software Fair & Final Release | Demonstrated Venn at the CS194 Software Fair and submitted final code, documentation, demo video, and evaluation materials.
+
+</body></html>
+
+## Design Considerations
+
+### Key Links
+
+* https://developer.apple.com/design/human-interface-guidelines/
+* https://m3.material.io/
+* https://www.w3.org/WAI/standards-guidelines/wcag/
+* https://mobbin.com/
+
+As Venn evolved, we continuously refined the user experience through user interviews, prototype testing, and iterative feedback. Our design philosophy focused on reducing friction when capturing content, helping users rediscover previously saved information, and transforming passive collections of memories into actionable recommendations.
+
+### Key Design Considerations
+
+* **Low-friction content capture** – Users should be able to quickly import screenshots, photos, notes, social media content, and other memories with minimal effort.
+
+* **Memory retrieval over storage** – Rather than acting as another repository, Venn prioritizes resurfacing relevant content and generating meaningful recommendations.
+
+* **Explainable recommendations** – Users should understand why specific recommendations, itineraries, or bucket list items were generated from their saved content.
+
+* **Reflection and action** – Interfaces should encourage users not only to save memories but also to revisit them and take meaningful action.
+
+* **Mobile-first design** – Since most content capture occurs on mobile devices, interactions were designed primarily for mobile workflows.
+
+* **Trust and privacy** – Because users upload personal memories and interests, clear permissions and transparency were prioritized throughout the experience.
+
+* **Accessibility and readability** – Visual hierarchy, typography, spacing, and contrast were designed to support usability across a wide range of users.
+
+
