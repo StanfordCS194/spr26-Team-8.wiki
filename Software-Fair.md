@@ -38,22 +38,3 @@ Together, these metrics provide evidence that Venn is achieving its core mission
 * **Retention** demonstrates that some users found enough value in the experience to return and continue engaging with the platform.
 
 While long-term retention remains the largest opportunity for improvement, the overall data suggests that users understand and engage with Venn's central experience of transforming fragmented digital content into personalized insights, recommendations, and real-world actions.
-
-## Timeline
-Date | Milestone | Outcome
--- | -- | --
-Early April | Team Formation & Problem Discovery | Established team, identified the problem of fragmented digital memories and intentions, and began customer discovery interviews.
-April 3–13 | Product Requirements Document (PRD) | Defined Venn's vision, target users, core features, success metrics, and technical requirements.
-April 6–24 | Customer Discovery & Market Research | Conducted user interviews and validated that users save content across many platforms but rarely revisit it.
-Mid–Late April | Early Prototyping | Created initial designs and workflows for content ingestion, memory retrieval, and chatbot interactions.
-April 29 | Demo Day 1 – Functional Prototype | Presented the first working prototype and collected user feedback on uploads, retrieval, and recommendation generation.
-Early May | User Flow & Test Plan Development | Designed evaluation metrics, KPIs, testing procedures, and success criteria.
-May 13 | Demo Day 2 – Midpoint Review | Tested a more complete version of Venn with users following structured test plans and gathered quantitative feedback.
-Mid–Late May | Feature Iteration & Analytics Integration | Improved onboarding, uploads, recommendation generation, and implemented KPI tracking dashboards.
-Late May | TestFlight Release | Deployed the near-final version to TestFlight, enabling real-world testing and collection of engagement metrics such as uploads, prompts, retention, and session duration.
-Early June | Final User Testing & KPI Evaluation | Analyzed user engagement data and validated Venn's ability to transform saved content into personalized recommendations and actions.
-June 10 | Software Fair & Final Release | Demonstrated Venn at the CS194 Software Fair and submitted final code, documentation, demo video, and evaluation materials.
-
-</body></html>
-
-## Design Considerations
