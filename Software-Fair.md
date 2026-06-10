@@ -1,5 +1,5 @@
 ### Demo Video
-![Demo Video](https://github.com/StanfordCS194/spr26-Team-8/blob/main/images/UploadsPerSession.png)
+[Demo Video](https://office365stanford-my.sharepoint.com/:v:/g/personal/medhya_stanford_edu/IQBu7EgdJYsqTZyZxUCd89S9AbW2BCuZ11yzwCjrW1Ot2eU?e=6O2WxX)
 
 
 ### KPI Measurements
