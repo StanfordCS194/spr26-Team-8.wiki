@@ -211,3 +211,236 @@ P2 = Stretch Goal (Future feature that would be nice to have if there is extra t
 | Future Self & Discovery | 5.2 Memory Capsules & Time Travel Reflection | Medium | Medium | As a user, I want to save messages for my future self and reflect on how I have changed so I can better understand my growth. | P2 |
 | Future Self & Discovery | 5.3 Personalized Discovery Feed | High | High | As a user, I want personalized recommendations for places, events, and activities so I can turn my interests into real experiences. | P1 |
 | Future Self & Discovery | 5.4 Time-Aware Recommendations | High | High | As a user, I want recommendations tailored to specific times and contexts so they are relevant when I need them. | P1 |
+
+# Product Requirements
+
+## Feature 1: Capture & Save
+
+Venn makes it easy for users to quickly save moments, ideas, goals, and inspiration from anywhere. Instead of requiring users to journal or manually organize everything, Venn lets them capture content in whatever format already fits naturally into their lives.
+
+### What problem does it solve?
+
+Students and recent movers constantly save things across different apps—screenshots, TikToks, Instagram posts, photos, notes, PDFs, restaurants, goals, and ideas—but later lose track of them. Existing tools are fragmented and make saving feel like work. Venn solves this by creating one simple place to save anything that matters.
+
+### How does it solve it?
+
+Users can:
+- Upload photos and videos from their camera roll
+- Share content directly into Venn from apps like Instagram, TikTok, Safari, Notes, and Messages
+- Save text snippets, links, screenshots, PDFs, and documents
+- Quickly jot down thoughts without needing to organize them immediately
+
+### Priority
+
+**High Priority / MVP**
+
+### When?
+
+First release. This is the foundation for all later retrieval, AI, and social features.
+
+### Feature 1.1: Upload from Photo Library
+
+- Especially important for both students and recent movers
+- Supports saving memories, screenshots, outfits, restaurants, places, events, and inspiration
+- No manual organization required at first
+
+Venn automatically groups saved content into dynamic collections based on:
+- Theme (e.g., Restaurants, Outfits, Travel Ideas)
+- Time (e.g., Saved This Month)
+- Intent (e.g., Things to Try Soon)
+
+### Feature 1.2: Upload from Files
+
+- Supports importing PDFs, screenshots, class notes, documents, and saved plans
+- More useful after users already begin saving content regularly
+
+### Feature 1.3: Share to Venn from Other Apps
+
+- One-tap share extension into Venn
+- Makes it easy to save content in the moment before users forget about it
+- Supports links, screenshots, posts, text, and media
+
+---
+
+## Feature 2: Organize & Retrieve
+
+Once users save content, Venn helps them browse, organize, and find it later.
+
+### What problem does it solve?
+
+Even when people save lots of things, they often cannot find them again. Content becomes scattered and buried over time. Students want to revisit ideas, restaurants, outfits, goals, and memories. Recent movers want to keep track of places they want to visit, routines they want to build, and people they want to reconnect with.
+
+### How does it solve it?
+
+Venn gives users a single feed of everything they have saved and allows them to search, filter, and organize content into meaningful collections.
+
+### Priority
+
+**High Priority**
+
+### When?
+
+Core browsing and search should launch early. Organization features can follow shortly after.
+
+### Feature 2.1: Search + Retrieval
+
+- Unified feed of photos, screenshots, links, notes, documents, and memories
+- Organized chronologically and easy to revisit
+- Search by keywords, people, date, category, or content type
+- Filters such as restaurants, goals, photos, or saved this month
+- Automatic categories generated
+
+A dedicated feed resurfaces previously saved content:
+
+- "You saved this 2 weeks ago"
+- "You've saved similar things 3 times"
+- "Still interested in this?"
+
+### Feature 2.2: Share Content with Friends
+
+- Invite friends into the app
+- Compare interests, goals, favorite places, and saved content
+- Share items that friends may be interested in
+
+---
+
+## Feature 3: AI Chat & Memory
+
+Venn transforms saved content into actionable outputs like plans, itineraries, and decisions—not just answers.
+
+### What problem does it solve?
+
+People often save content because it matters to them, but later forget why they saved it or never act on it. They want help making plans.
+
+### How does it solve it?
+
+Users can talk to Venn conversationally and ask questions about what they have saved while generating new itineraries and ideas.
+
+Examples:
+
+- "What should I do Saturday?"
+- "Make a bucket list"
+- "Make an itinerary"
+
+### Priority
+
+**High Priority**
+
+### When?
+
+Natural language search should launch early once users have saved enough content. Deeper insights and generative outputs can come later.
+
+### Feature 3.1: Chatbot for Generative Ideas & Lists
+
+- Generate trip ideas, shopping lists, or summaries from saved content
+- Generate collaborative bucket lists and plans with friends
+- More valuable for students planning social activities and recent movers exploring a new city
+- Ask for advice, plans, reminders, or help deciding what to do
+- Makes the experience feel more natural and supportive
+
+### Feature 3.2: Social Challenges and Shared Goals
+
+Friends can create small goals or adventures together.
+
+Examples:
+
+- "Try 3 new coffee shops this month."
+- "Go on one spontaneous adventure before finals."
+- "Each person adds one thing to a shared bucket list."
+
+---
+
+## Feature 4: Proactive Engagement
+
+Venn does not just store memories—it helps users follow through on the things they care about.
+
+### What problem does it solve?
+
+Many people already know what they want to do—text a friend, visit a place, work on a goal—but struggle to remember or act in the moment. Existing reminders often feel generic or easy to ignore. This is especially important for recent movers trying to build routines and make new friends, and for students balancing many competing priorities.
+
+### How does it solve it?
+
+Venn sends personalized reminders and suggestions based on what users have saved and what matters to them.
+
+Examples:
+
+- "You said you wanted to text Maya this week—did you?"
+- "You saved this coffee shop three times. Want to go this weekend?"
+- "You and Sarah both wanted to try this restaurant."
+
+### Priority
+
+**Medium Priority**
+
+### When?
+
+Basic reminders should be included in the MVP. More advanced contextual suggestions can come after the core memory system is working.
+
+### Feature 4.1: Nudges in the App
+
+- Personalized push notifications
+- Optional SMS reminders
+- Based on previous saves, goals, and recurring interests
+- Helps users revisit and act on what they care about
+
+### Feature 4.2: Conversing in Text
+
+- Respond to text messages
+- Chat with Venn through iMessage
+
+---
+
+## Stretch Goal: Feature 5 – Future Self + Discovery
+
+Venn helps users connect their past, present, and future by turning memories and interests into reflections, stories, and new experiences.
+
+### What problem does it solve?
+
+People often struggle to notice how they are changing over time. They forget old goals, lose sight of what once mattered to them, and rarely revisit the photos, notes, or memories they save. Even when people know what they care about, they often do not know how to turn those interests into meaningful real-world experiences.
+
+### How does it solve it?
+
+Venn stores meaningful moments, goals, and memories over time, then uses them to create future-facing reflections and recommendations. It can compare who users are now to who they used to be, preserve important memories, and suggest new things to do based on what they care about.
+
+### Priority
+
+**Stretch Goal / Low Priority**
+
+### When?
+
+After launch, once users have built up enough memories, goals, and interests for Venn to generate meaningful reflections and recommendations.
+
+### Feature 5.1: Story Mode / Monthly Recap (Venn Diagram)
+
+Every month, Venn automatically creates a scrapbook-style story of the user's month.
+
+- Summarizes what mattered most
+- Highlights who they spent time with
+- Shows how interests changed over time
+- Turns raw memories into something emotional and shareable
+
+Graphics:
+- Detect recurring interests, moods, people, goals, and activities
+- Create visualizations such as favorite foods, places, clothing styles, and themes
+- Create shared visualizations and mind maps showing overlap with friends
+- Resurface key content over time
+
+### Feature 5.2: Memory Capsules + Time Travel Reflection
+
+- Save photos, notes, goals, or voice memos to reopen later
+- Send messages to your future self or friends
+- Compare your current self to your past self
+- Highlight changes in interests, friendships, goals, and identity over time
+
+### Feature 5.3: Personalized Discovery Feed
+
+- Recommend nearby places, events, and activities
+- Connect old interests and memories to new experiences
+- Surface ideas that align with both the user and their friends
+
+### Feature 5.4: Time Tracking
+
+- Sync with calendars
+- Track dates and timelines associated with memories
+- Enable timeline-based retrieval and generation
+- Trigger context-aware recommendations and notifications
